@@ -1,5 +1,5 @@
 hiiii
-i'm gale, a novice programmer and gamedev
+i'm **_kom_**, a novice programmer and gamedev
 with nothing to show :')
 
 (...YET)
