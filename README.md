@@ -1,5 +1,5 @@
 hiiii
 i'm **_kom_**, a novice programmer and bad gamedev
-with nothing to show :')
+with nothing fancy to show :')
 
 (...YET)
