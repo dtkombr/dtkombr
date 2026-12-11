@@ -1,4 +1,5 @@
-hiiii ![Octocat](mona-loading-deafult.gif)
+hiiii 
+![Octocat](mona-loading-deafult.gif)
 i'm **_kom_**, a novice programmer and bad gamedev
 with nothing fancy to show :')
 
