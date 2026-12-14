@@ -1,6 +1,6 @@
 hiiii 
 ![Octocat](mona-loading-deafult.gif)
-i'm **_petra_**(for now), a novice programmer and bad gamedev
+i'm **_petra_**, a novice programmer and bad gamedev
 with nothing fancy to show :')
 
 (...YET)
