@@ -1,5 +1,3 @@
-hiiii 
-![Octocat](mona-loading-deafult.gif)
 i'm **_petra_**, a novice programmer and bad gamedev
 with nothing fancy to show :')
 
