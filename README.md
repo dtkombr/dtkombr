@@ -1,4 +1,4 @@
-i'm **_petra_**, a novice programmer and bad gamedev
+i'm **_rama_**, a novice programmer and bad gamedev
 with nothing fancy to show :')
 
 (...YET)
